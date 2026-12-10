@@ -1,0 +1,16 @@
+{
+	"@metadata": {
+		"authors": [
+			"Artsiom91"
+		]
+	},
+	"prefs-userpage": "Старонка ўдзельніка",
+	"realme-desc": "Дазваляе верыфікаваць URL-адрасы, якія выкарыстоўваюцца на старонках удзельнікаў.",
+	"realme-preference-desc": "URL-адрасы вонкавых профіляў:",
+	"realme-preference-error-invalid": "<code>$1</code> не з’яўляецца карэктным URL-адрасам.",
+	"realme-preference-error-not-http": "URL-адрас <code>$1</code> мусіць выкарыстоўваць <code>http://</code> або <code>https://</code> у якасці пратакола замест <code>$2</code>.",
+	"realme-preference-error-too-many": "Вы можаце пазначыць толькі $1 URL-{{PLURAL:$1|адрас|адрасы|адрасоў}}.",
+	"realme-preference-help": "Дадайце па адным URL-адрасе на радок. Калі гэтыя URL-адрасы ўжываюцца на вашай старонцы ўдзельніка, на яе будуць дададзены адпаведныя [https://ru.wikipedia.org/wiki/Элементы_HTML HTML-тэгі] <code>&lt;link rel=\"me\"&gt;</code>, якія некаторыя платформы (напрыклад, Mastodon) выкарыстоўваюць для пазнакі спасылак у профілі як верыфікаваных. За дадатковай інфармацыяй звяртайцеся на [https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Extension:RealMe староку даведкі] на MediaWiki.org.",
+	"realme-config-error-canonical": "Загалоўкі старонак мусяць быць зададзены у кананічнай форме, ужывайце <code>$1</code> замест <code>$2</code>.",
+	"realme-config-error-invalidtitle": "<code>$1</code> не з’яўляецца карэктным загалоўкам старонкі."
+}
