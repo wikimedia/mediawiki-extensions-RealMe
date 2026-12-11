@@ -1,0 +1,16 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"prefs-userpage": "Pàjina utensa",
+	"realme-desc": "Parmete de verificar i URL doparà inte łe pàjine utensa.",
+	"realme-preference-desc": "URL dei profiłi esterni:",
+	"realme-preference-error-invalid": "<code>$1</code> no’l xe un URL vàłido.",
+	"realme-preference-error-not-http": "L’URL <code>$1</code> el ga da doparar el protocoło <code>http://</code> o <code>https://</code> invese de <code>$2</code>.",
+	"realme-preference-error-too-many": "Te połi speçifegar màsimo {{PLURAL:$1|un URL|$1 URL}}.",
+	"realme-preference-help": "Xonta un URL par riga. Co sti URL i vien doparà inte ła to pàjina utensa, a ła pàjina ghe vegnarà xontà i [https://en.wikipedia.org/wiki/HTML_element tag HTML] <code>&lt;link rel=\"me\"&gt;</code> corispondenti. Çerte piataforme (par exenpio Mastodon) łe dòpara sti tag par marcar i łigamenti ai profiłi cofà verificà. Par pì informasion, varda ła [https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Extension:RealMe pàjina de juto] su MediaWiki.org.",
+	"realme-config-error-canonical": "I tìtołi de pàjina i ga da èsar speçifegà inte ła forma canònega. Dòpara <code>$1</code> invese de <code>$2</code>.",
+	"realme-config-error-invalidtitle": "<code>$1</code> no’l xe un tìtoło de pàjina vàłido."
+}
