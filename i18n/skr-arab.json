@@ -1,0 +1,16 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"prefs-userpage": "ورتکار صفحہ",
+	"realme-desc": "ورتکار صفحیاں تے ورتے ڳئے URLs دی تصدیق دی اجازت ݙیندا ہے۔",
+	"realme-preference-desc": "ٻاہرلے پروفائلاں دے URLs:",
+	"realme-preference-error-invalid": "<code>$1</code> ہک درست URL کائنی۔",
+	"realme-preference-error-not-http": "URL <code>$1</code> کوں پروٹوکول دے طور تے <code>$2</code> دی بجائے <code>http://</code> یا <code>https://</code> ورتݨا چاہیدا ہے۔",
+	"realme-preference-error-too-many": "تساں صرف {{PLURAL:$1|ہک URL|$1 URLs}} مقرر کر سڳدے او۔",
+	"realme-preference-help": "مہربانی کر کے فی لائن ہک URL شامل کرو۔ جݙاں ایہ URLs تہاڈے ورتکار صفحے تے ورتے ویندے ہن، ملدے جلدے <code>&lt;link rel=\"me\"&gt;</code> [https://en.wikipedia.org/wiki/HTML_element HTML ٹیگ] صفحے وچ شامل تھی ویسن، جیہڑے کجھ پلیٹ فارم (مثال دے طور تے Mastodon) پروفائل لنکاں کوں تصدیق شدہ نشان زد کرݨ کیتے ورتیندے ہن۔ ودھ معلومات کیتے، MediaWiki.org تے [https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Extension:RealMe RealMe مدد صفحہ] ݙیکھو۔",
+	"realme-config-error-canonical": "صفحہ عنوان انہاں دی معیاری شکل وچ مقرر کرݨے ہن، <code>$2</code> دی بجائے <code>$1</code> ورتو",
+	"realme-config-error-invalidtitle": "<code>$1</code> ہک درست صفحہ عنوان کائنی۔"
+}
